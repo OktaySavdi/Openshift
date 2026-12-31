@@ -29,7 +29,7 @@ subjects:
   name: clear-job
   namespace: oktay
 ---
-apiVersion: batch/v1beta1
+apiVersion: batch/v1
 kind: CronJob
 metadata:
   name: clear-completed-job

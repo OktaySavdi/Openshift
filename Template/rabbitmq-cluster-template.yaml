@@ -125,7 +125,7 @@ objects:
         port: 5672
         targetPort: 5672
 
-- apiVersion: apps/v1beta1
+- apiVersion: apps/v1
   kind: StatefulSet
   metadata:
     name: ${CLUSTER_NAME}

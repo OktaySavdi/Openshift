@@ -99,7 +99,7 @@ data:
     CN=Developers,CN=users,DC=ad,DC=example,DC=com
 ---
 kind: CronJob
-apiVersion: batch/v1beta1
+apiVersion: batch/v1
 metadata:
   name: ldap-group-syncer
   namespace: openshift-authentication

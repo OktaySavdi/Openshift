@@ -44,7 +44,7 @@ oc create configmap ldap-config --from-file ldap-group-sync.yaml=tmp/ldap-sync-c
 ```
 Create a CronJob:
 ```yaml
-apiVersion: batch/v1beta1
+apiVersion: batch/v1
 kind: CronJob
 metadata:
   name: group-sync
